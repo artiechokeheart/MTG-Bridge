@@ -67,8 +67,6 @@ The solution must meet both functional and non-functional requirements as define
 
 ## **1.6. Assumptions**
 
--
-
 ## **1.7. Risks & Mitigation**
 
 | ID  | Risk | Mitigation |
@@ -81,3 +79,43 @@ MTG Bridge aims to provide the creator with hands-on experience working on a pro
 # **2\. Architectural View**
 
 #### **2.1 Considerations \- [EXAMPLE]:**
+
+---
+
+# **3\. Architectural Components**
+
+## **3.1. Introduction & Overview**
+
+**User Request Flow:**
+
+**API Interaction:**
+
+**Data & Search Logic:** For complex search queries, the API Lambda function queries the
+
+**Data Synchronization:**
+
+**Asynchronous Data Aggregation:**
+
+## **3.1. EXAMPLE AWS CloudFront (CDN)**
+
+CloudFront serves as the primary user entry point. It delivers the static Next.js frontend application (hosted in S3) from edge locations for low latency and routes dynamic API requests to API Gateway.
+
+## **4.1. Operational Excellence**
+
+## **4.2. Security**
+
+## **4.3. Reliability**
+
+## **4.4. Performance Efficiency**
+
+## **4.5. Cost Optimization**
+
+## **4.6. Sustainability**
+
+---
+
+# **5\. Deployment View**
+
+## **5.1. Environments**
+
+## **5.2. CI/CD Pipeline**
