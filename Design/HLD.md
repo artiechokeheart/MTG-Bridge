@@ -23,6 +23,8 @@
 
 This document outlines the High-Level Design (HLD) for 'MTG Bridge', a Single Page Application (SPA) that acts as a hub-and-spoke synchronization and translation engine across MTG platforms.
 
+MTG Bridge is fundamentally a data engineering and software architecture project, with a user interface built around it.
+
 ### **0.3.1 Vision**
 
 To create an easy to use tool that allows users to sync data across multiple platforms used to facilitate playing and creating decks for MTG Commander. Providing players with a better way to store their collection data, buy lists and deck lists which means less admin time organising and more time for playing and deck crafting.
